@@ -1,0 +1,13 @@
+{
+  "name": "VoxProto AI",
+  "description": "Voice-driven web prototype builder with multi-tier subscription plans. Transform spoken ideas into functional prototypes instantly.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "voice_to_text",
+    "ai_prototype_generation",
+    "github_integration",
+    "vercel_deployment"
+  ]
+}
